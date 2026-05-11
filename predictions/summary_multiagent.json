@@ -1,0 +1,30 @@
+{
+  "architecture": {
+    "agent_A": "Qwen2-VL-2B + LoRA + ClassificationHead (fine-tuned by us)",
+    "agent_B": "EasyOCR + cardiffnlp/twitter-roberta-base-hate (pre-trained)",
+    "agent_C": "all-MiniLM-L6-v2 RAG retrieval -> LLM reasoning",
+    "judge": "Deterministic weighted ensemble; LLM only generates explanation",
+    "weights": {
+      "A": 0.7,
+      "B": 0.2,
+      "C": 0.1
+    }
+  },
+  "dl_only": {
+    "auroc": 0.7901,
+    "accuracy_0.5": 0.71,
+    "f1_0.5": 0.7071,
+    "best_threshold": 0.0421,
+    "accuracy_opt": 0.716,
+    "f1_opt": 0.7517
+  },
+  "ensemble": {
+    "auroc": 0.7588,
+    "accuracy_0.5": 0.714,
+    "f1_0.5": 0.7157,
+    "best_threshold": 0.2538,
+    "accuracy_opt": 0.722,
+    "f1_opt": 0.7504
+  },
+  "n_samples": 500
+}

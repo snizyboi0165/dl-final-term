@@ -1,0 +1,11 @@
+{
+  "model": "blip-itm-base",
+  "model_id": "Salesforce/blip-itm-base-coco",
+  "auroc": 0.5286,
+  "accuracy_0.5": 0.526,
+  "f1_0.5": 0.6468,
+  "best_threshold": 0.4996,
+  "accuracy_opt": 0.504,
+  "f1_opt": 0.6676,
+  "n_samples": 500
+}

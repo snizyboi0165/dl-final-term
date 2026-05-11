@@ -1,0 +1,11 @@
+{
+  "model": "qwen2-vl-2b",
+  "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+  "auroc": 0.7178,
+  "accuracy_0.5": 0.612,
+  "f1_0.5": 0.4641,
+  "best_threshold": 0.0534,
+  "accuracy_opt": 0.628,
+  "f1_opt": 0.7,
+  "n_samples": 500
+}

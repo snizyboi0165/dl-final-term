@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "class_distribution": {
+    "train": {
+      "total": 8500,
+      "benign": 5450,
+      "hateful": 3050,
+      "ratio": 1.7868852459016393
+    },
+    "dev": {
+      "total": 500,
+      "benign": 250,
+      "hateful": 250,
+      "ratio": 1.0
+    }
+  },
+  "pos_weight": 1.7869,
+  "bad_images_dev": [],
+  "empty_text_dev": [],
+  "augmentation": {
+    "ColorJitter": {
+      "brightness": 0.2,
+      "contrast": 0.2,
+      "saturation": 0.1,
+      "hue": 0.05
+    },
+    "RandomHorizontalFlip": {
+      "p": 0.3
+    },
+    "RandomRotation": {
+      "degrees": 5
+    },
+    "RandomResizedCrop": {
+      "scale": [
+        0.85,
+        1.0
+      ],
+      "ratio": [
+        0.9,
+        1.1
+      ]
+    },
+    "note": "Only applied during training (Step 3). Benchmark uses original images."
+  }
+}

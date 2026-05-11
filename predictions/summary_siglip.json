@@ -1,0 +1,11 @@
+{
+  "model": "siglip-so400m-patch14-384",
+  "model_id": "google/siglip-so400m-patch14-384",
+  "auroc": 0.6088,
+  "accuracy_0.5": 0.564,
+  "f1_0.5": 0.5569,
+  "best_threshold": 0.1454,
+  "accuracy_opt": 0.554,
+  "f1_opt": 0.6763,
+  "n_samples": 500
+}

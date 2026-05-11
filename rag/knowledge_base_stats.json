@@ -1,0 +1,8 @@
+{
+  "dog_whistles_count": 9,
+  "hate_symbols_count": 8,
+  "total_documents": 17,
+  "collection_name": "hate_knowledge",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "chroma_dir": "D:\\CODE\\DL\\Hateful Meme Local\\rag\\chroma_db"
+}
